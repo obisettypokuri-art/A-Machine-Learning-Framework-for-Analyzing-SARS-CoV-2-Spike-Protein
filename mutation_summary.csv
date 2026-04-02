@@ -1,0 +1,7 @@
+Variant,Mean_Mutations,Std_Mutations,Median_Mutations,Max_Mutations,Lineage,Origin
+Alpha,46.794,202.93437255428168,8.0,1177,B.1.1.7,United Kingdom
+Beta,229.824,226.17157430587957,171.0,1122,B.1.351,South Africa
+Delta,1111.83,62.22251280686115,1121.0,1123,B.1.617.2,India
+Gamma,1107.638,10.969911394355014,1107.0,1186,P.1,Brazil
+Omicron,777.512,478.7796715149882,1105.0,1165,B.1.1.529,South Africa
+Unclassifiable,861.826,443.676764913377,1106.0,1166,Unknown,Various
